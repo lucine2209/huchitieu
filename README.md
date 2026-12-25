@@ -17,15 +17,6 @@ Trang web ghi chép chi tiêu theo hũ, giao diện dành cho người yêu mèo
 
 Toàn bộ trang nằm trong một file `index.html`, không cần cài đặt gì thêm. Tải file về rồi mở bằng trình duyệt là chạy. Khi có mạng, trang tải thêm phông chữ từ Google Fonts.
 
-## Đưa lên GitHub Pages
-
-1. Tạo một repository mới trên GitHub.
-2. Chọn **Add file**, **Upload files**, rồi tải lên `index.html` và `README.md`.
-3. Vào **Settings**, **Pages**. Ở mục **Branch**, chọn `main`, thư mục `/ (root)`, rồi bấm **Save**.
-4. Đợi vài phút, trang sẽ có ở địa chỉ `https://<tên-tài-khoản>.github.io/<tên-repository>/`.
-
-GitHub Pages với tài khoản miễn phí cần repository ở chế độ công khai.
-
 ## Dữ liệu nằm ở đâu
 
 Khi chạy trên GitHub Pages hoặc mở từ máy, dữ liệu chỉ nằm trong trình duyệt đang dùng (`localStorage`). Dữ liệu không được gửi lên GitHub và không tự đồng bộ giữa các thiết bị. Nếu xóa dữ liệu duyệt web, sổ cũng mất theo.
